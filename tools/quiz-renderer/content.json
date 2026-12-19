@@ -1,0 +1,1087 @@
+{
+ "reels": [
+  {
+   "kind": "tf3",
+   "slug": "tf-provinces-senate-1949",
+   "items": [
+    {
+     "statement": "Canada has 10 provinces and 3 territories.",
+     "answer": true,
+     "explain": "**10 provinces** and **3 territories**."
+    },
+    {
+     "statement": "Elected Members of Parliament sit in the Senate.",
+     "answer": false,
+     "explain": "MPs sit in the **House of Commons**. Senators are appointed."
+    },
+    {
+     "statement": "Newfoundland and Labrador joined Canada in 1949.",
+     "answer": true,
+     "explain": "It was the **last province** to join."
+    }
+   ],
+   "hook": "True or false x3 🇨🇦 Provinces, the Senate and 1949.",
+   "yt": "True or false x3: provinces, Senate, 1949 | Canadian citizenship test quiz",
+   "date": "2026-12-19",
+   "time": "16:03",
+   "exam": "cz",
+   "id": "1219-cz-tf-provinces-senate-1949",
+   "music": "a1-sunday",
+   "caption": "True or false x3 🇨🇦 Provinces, the Senate and 1949.\n\nHow many did you get right? Comment 0, 1, 2 or 3 👇\n\nWant 20 more? Free 20-question practice test, no sign-up: examwise.ca (link in bio).\n\nIndependent practice. Not affiliated with IRCC.\n\n#canadiancitizenship #citizenshiptest #canadiancitizenshiptest #newcomerstocanada"
+  },
+  {
+   "kind": "tf3",
+   "slug": "tf-remembrance-flag-toronto",
+   "items": [
+    {
+     "statement": "Remembrance Day is on November 11.",
+     "answer": true,
+     "explain": "Canadians remember those who **served and died** in wars."
+    },
+    {
+     "statement": "Canada's maple leaf flag was first raised in 1867.",
+     "answer": false,
+     "explain": "It was first raised in **1965**."
+    },
+    {
+     "statement": "Toronto is Canada's largest city.",
+     "answer": true,
+     "explain": "Toronto is the **largest city** in Canada."
+    }
+   ],
+   "hook": "True or false x3 🇨🇦 Remembrance Day, the flag and Canada's largest city.",
+   "yt": "True or false x3: Remembrance Day, the flag, Toronto | Canadian citizenship test quiz",
+   "date": "2026-12-20",
+   "time": "16:03",
+   "exam": "cz",
+   "id": "1220-cz-tf-remembrance-flag-toronto",
+   "music": "a2-morning",
+   "caption": "True or false x3 🇨🇦 Remembrance Day, the flag and Canada's largest city.\n\nHow many did you get right? Comment 0, 1, 2 or 3 👇\n\nWant 20 more? Free 20-question practice test, no sign-up: examwise.ca (link in bio).\n\nIndependent practice. Not affiliated with IRCC.\n\n#canadiancitizenship #citizenshiptest #canadiancitizenshiptest #newcomerstocanada"
+  },
+  {
+   "kind": "abcd",
+   "slug": "nunavut-year",
+   "label": "CANADIAN HISTORY",
+   "question": "When did Nunavut become a territory?",
+   "options": [
+    "1867",
+    "1949",
+    "1982",
+    "1999"
+   ],
+   "answer": 3,
+   "explain": "Nunavut, meaning **“our land”** in Inuktitut, became Canada's newest territory in **1999**.",
+   "hook": "When did Nunavut become a territory? 🇨🇦 Comment A, B, C or D before the timer runs out 👇",
+   "yt": "When did Nunavut become a territory? | Canadian citizenship test quiz",
+   "date": "2026-12-21",
+   "time": "16:03",
+   "exam": "cz",
+   "id": "1221-cz-nunavut-year",
+   "music": "a3-steady",
+   "comment": "Comment A, B, C or D 👇",
+   "caption": "When did Nunavut become a territory? 🇨🇦 Comment A, B, C or D before the timer runs out 👇\n\nWant 20 more? Free 20-question practice test, no sign-up: examwise.ca (link in bio).\n\nIndependent practice. Not affiliated with IRCC.\n\n#canadiancitizenship #citizenshiptest #canadiancitizenshiptest #newcomerstocanada"
+  },
+  {
+   "kind": "tf3",
+   "slug": "tf-voting",
+   "items": [
+    {
+     "statement": "By law, Canadian citizens must vote in federal elections.",
+     "answer": false,
+     "explain": "Voting is a **right and a responsibility**, but not required by law."
+    },
+    {
+     "statement": "You must be 18 or older to vote in a federal election.",
+     "answer": true,
+     "explain": "Citizens **18 and older** can vote."
+    },
+    {
+     "statement": "Each Member of Parliament represents an electoral district, also called a riding.",
+     "answer": true,
+     "explain": "There is **one MP per riding**."
+    }
+   ],
+   "hook": "True or false x3 🇨🇦 Voting and elections.",
+   "yt": "True or false x3: voting and elections | Canadian citizenship test quiz",
+   "date": "2026-12-22",
+   "time": "16:03",
+   "exam": "cz",
+   "id": "1222-cz-tf-voting",
+   "music": "a4-focus",
+   "caption": "True or false x3 🇨🇦 Voting and elections.\n\nHow many did you get right? Comment 0, 1, 2 or 3 👇\n\nWant 20 more? Free 20-question practice test, no sign-up: examwise.ca (link in bio).\n\nIndependent practice. Not affiliated with IRCC.\n\n#canadiancitizenship #citizenshiptest #canadiancitizenshiptest #newcomerstocanada"
+  },
+  {
+   "kind": "tf3",
+   "slug": "tf-vimy-vote-railway",
+   "items": [
+    {
+     "statement": "The Battle of Vimy Ridge was fought in 1917.",
+     "answer": true,
+     "explain": "**April 1917**, during the First World War."
+    },
+    {
+     "statement": "Most Canadian women won the right to vote in federal elections in 1918.",
+     "answer": true,
+     "explain": "**1918** for most women in federal elections."
+    },
+    {
+     "statement": "The Canadian Pacific Railway was completed in 1905.",
+     "answer": false,
+     "explain": "The last spike was driven in **1885**."
+    }
+   ],
+   "hook": "True or false x3 🇨🇦 Vimy Ridge, the vote and the railway.",
+   "yt": "True or false x3: Vimy Ridge, women's vote, the railway | Canadian citizenship test quiz",
+   "date": "2026-12-23",
+   "time": "16:03",
+   "exam": "cz",
+   "id": "1223-cz-tf-vimy-vote-railway",
+   "music": "a1-sunday",
+   "caption": "True or false x3 🇨🇦 Vimy Ridge, the vote and the railway.\n\nHow many did you get right? Comment 0, 1, 2 or 3 👇\n\nWant 20 more? Free 20-question practice test, no sign-up: examwise.ca (link in bio).\n\nIndependent practice. Not affiliated with IRCC.\n\n#canadiancitizenship #citizenshiptest #canadiancitizenshiptest #newcomerstocanada"
+  },
+  {
+   "kind": "abcd",
+   "slug": "first-prime-minister",
+   "label": "CANADIAN HISTORY",
+   "question": "Who was Canada's first Prime Minister?",
+   "options": [
+    "Sir Wilfrid Laurier",
+    "Sir John A. Macdonald",
+    "Lester B. Pearson",
+    "Sir George-Étienne Cartier"
+   ],
+   "answer": 1,
+   "explain": "**Sir John A. Macdonald** became Canada's first Prime Minister in **1867**.",
+   "hook": "Who was Canada's first Prime Minister? 🇨🇦 Comment A, B, C or D before the timer runs out 👇",
+   "yt": "Who was Canada's first Prime Minister? | Canadian citizenship test quiz",
+   "date": "2026-12-24",
+   "time": "16:03",
+   "exam": "cz",
+   "id": "1224-cz-first-prime-minister",
+   "music": "a2-morning",
+   "comment": "Comment A, B, C or D 👇",
+   "caption": "Who was Canada's first Prime Minister? 🇨🇦 Comment A, B, C or D before the timer runs out 👇\n\nWant 20 more? Free 20-question practice test, no sign-up: examwise.ca (link in bio).\n\nIndependent practice. Not affiliated with IRCC.\n\n#canadiancitizenship #citizenshiptest #canadiancitizenshiptest #newcomerstocanada"
+  },
+  {
+   "kind": "tf3",
+   "slug": "tf-champlain-gg-ottawa",
+   "items": [
+    {
+     "statement": "Samuel de Champlain founded Quebec City in 1608.",
+     "answer": true,
+     "explain": "Quebec City was founded in **1608**."
+    },
+    {
+     "statement": "The Governor General is elected by Canadians.",
+     "answer": false,
+     "explain": "The Governor General is **appointed by the King** on the Prime Minister's advice."
+    },
+    {
+     "statement": "Queen Victoria chose Ottawa as the capital.",
+     "answer": true,
+     "explain": "She chose Ottawa in **1857**."
+    }
+   ],
+   "hook": "True or false x3 🇨🇦 Champlain, the Governor General and Ottawa.",
+   "yt": "True or false x3: Champlain, Governor General, Ottawa | Canadian citizenship test quiz",
+   "date": "2026-12-25",
+   "time": "16:03",
+   "exam": "cz",
+   "id": "1225-cz-tf-champlain-gg-ottawa",
+   "music": "a3-steady",
+   "caption": "True or false x3 🇨🇦 Champlain, the Governor General and Ottawa.\n\nHow many did you get right? Comment 0, 1, 2 or 3 👇\n\nWant 20 more? Free 20-question practice test, no sign-up: examwise.ca (link in bio).\n\nIndependent practice. Not affiliated with IRCC.\n\n#canadiancitizenship #citizenshiptest #canadiancitizenshiptest #newcomerstocanada"
+  },
+  {
+   "kind": "tf3",
+   "slug": "tf-head-of-state-court-bc",
+   "items": [
+    {
+     "statement": "The Prime Minister is Canada's head of state.",
+     "answer": false,
+     "explain": "The **King** is head of state. The Prime Minister is head of government."
+    },
+    {
+     "statement": "The Supreme Court of Canada is the country's highest court.",
+     "answer": true,
+     "explain": "It is Canada's **final court of appeal**."
+    },
+    {
+     "statement": "British Columbia joined Canada in 1871.",
+     "answer": true,
+     "explain": "BC joined in **1871**."
+    }
+   ],
+   "hook": "True or false x3 🇨🇦 Head of state, the Supreme Court and BC.",
+   "yt": "True or false x3: head of state, Supreme Court, BC | Canadian citizenship test quiz",
+   "date": "2026-12-26",
+   "time": "16:03",
+   "exam": "cz",
+   "id": "1226-cz-tf-head-of-state-court-bc",
+   "music": "a4-focus",
+   "caption": "True or false x3 🇨🇦 Head of state, the Supreme Court and BC.\n\nHow many did you get right? Comment 0, 1, 2 or 3 👇\n\nWant 20 more? Free 20-question practice test, no sign-up: examwise.ca (link in bio).\n\nIndependent practice. Not affiliated with IRCC.\n\n#canadiancitizenship #citizenshiptest #canadiancitizenshiptest #newcomerstocanada"
+  },
+  {
+   "kind": "abcd",
+   "slug": "king-representative",
+   "label": "GOVERNMENT",
+   "question": "Who represents the King in Canada?",
+   "options": [
+    "The Prime Minister",
+    "The Governor General",
+    "The Chief Justice",
+    "The Speaker of the House"
+   ],
+   "answer": 1,
+   "explain": "The **Governor General** represents the King in Canada. In each province, it's the **Lieutenant Governor**.",
+   "hook": "Who represents the King in Canada? 🇨🇦 Comment A, B, C or D before the timer runs out 👇",
+   "yt": "Who represents the King in Canada? | Canadian citizenship test quiz",
+   "date": "2026-12-27",
+   "time": "16:03",
+   "exam": "cz",
+   "id": "1227-cz-king-representative",
+   "music": "a1-sunday",
+   "comment": "Comment A, B, C or D 👇",
+   "caption": "Who represents the King in Canada? 🇨🇦 Comment A, B, C or D before the timer runs out 👇\n\nWant 20 more? Free 20-question practice test, no sign-up: examwise.ca (link in bio).\n\nIndependent practice. Not affiliated with IRCC.\n\n#canadiancitizenship #citizenshiptest #canadiancitizenshiptest #newcomerstocanada"
+  },
+  {
+   "kind": "tf3",
+   "slug": "tf-confederation-dates",
+   "items": [
+    {
+     "statement": "The Charlottetown Conference took place in 1864.",
+     "answer": true,
+     "explain": "It led to **Confederation in 1867**."
+    },
+    {
+     "statement": "Manitoba joined Canada in 1870.",
+     "answer": true,
+     "explain": "Manitoba joined in **1870**."
+    },
+    {
+     "statement": "Alberta and Saskatchewan joined Canada in 1867.",
+     "answer": false,
+     "explain": "They joined in **1905**."
+    }
+   ],
+   "hook": "True or false x3 🇨🇦 Charlottetown, Manitoba, Alberta and Saskatchewan.",
+   "yt": "True or false x3: when provinces joined | Canadian citizenship test quiz",
+   "date": "2026-12-28",
+   "time": "16:03",
+   "exam": "cz",
+   "id": "1228-cz-tf-confederation-dates",
+   "music": "a2-morning",
+   "caption": "True or false x3 🇨🇦 Charlottetown, Manitoba, Alberta and Saskatchewan.\n\nHow many did you get right? Comment 0, 1, 2 or 3 👇\n\nWant 20 more? Free 20-question practice test, no sign-up: examwise.ca (link in bio).\n\nIndependent practice. Not affiliated with IRCC.\n\n#canadiancitizenship #citizenshiptest #canadiancitizenshiptest #newcomerstocanada"
+  },
+  {
+   "kind": "tf3",
+   "slug": "tf-rights-languages",
+   "items": [
+    {
+     "statement": "Habeas corpus is the right to challenge unlawful detention by the state.",
+     "answer": true,
+     "explain": "It is one of Canada's **oldest legal rights**."
+    },
+    {
+     "statement": "Serving on a jury is a responsibility of citizenship.",
+     "answer": true,
+     "explain": "Serving on a jury is a **responsibility** when called."
+    },
+    {
+     "statement": "English is Canada's only official language.",
+     "answer": false,
+     "explain": "English and **French** are both official languages."
+    }
+   ],
+   "hook": "True or false x3 🇨🇦 Rights, responsibilities and official languages.",
+   "yt": "True or false x3: rights and responsibilities | Canadian citizenship test quiz",
+   "date": "2026-12-29",
+   "time": "16:03",
+   "exam": "cz",
+   "id": "1229-cz-tf-rights-languages",
+   "music": "a3-steady",
+   "caption": "True or false x3 🇨🇦 Rights, responsibilities and official languages.\n\nHow many did you get right? Comment 0, 1, 2 or 3 👇\n\nWant 20 more? Free 20-question practice test, no sign-up: examwise.ca (link in bio).\n\nIndependent practice. Not affiliated with IRCC.\n\n#canadiancitizenship #citizenshiptest #canadiancitizenshiptest #newcomerstocanada"
+  },
+  {
+   "kind": "abcd",
+   "slug": "senators-chosen",
+   "label": "GOVERNMENT",
+   "question": "How are senators chosen?",
+   "options": [
+    "Elected by voters",
+    "Appointed by the Governor General",
+    "Chosen by the provinces",
+    "Elected by MPs"
+   ],
+   "answer": 1,
+   "explain": "Senators are **appointed by the Governor General** on the Prime Minister's advice. They serve until **age 75**.",
+   "hook": "How are senators chosen? 🇨🇦 Comment A, B, C or D before the timer runs out 👇",
+   "yt": "How are senators chosen? | Canadian citizenship test quiz",
+   "date": "2026-12-30",
+   "time": "16:03",
+   "exam": "cz",
+   "id": "1230-cz-senators-chosen",
+   "music": "a4-focus",
+   "comment": "Comment A, B, C or D 👇",
+   "caption": "How are senators chosen? 🇨🇦 Comment A, B, C or D before the timer runs out 👇\n\nWant 20 more? Free 20-question practice test, no sign-up: examwise.ca (link in bio).\n\nIndependent practice. Not affiliated with IRCC.\n\n#canadiancitizenship #citizenshiptest #canadiancitizenshiptest #newcomerstocanada"
+  },
+  {
+   "kind": "tf3",
+   "slug": "tf-railroad-inuit-anthem",
+   "items": [
+    {
+     "statement": "The Underground Railroad helped people escaping slavery in the US reach Canada.",
+     "answer": true,
+     "explain": "Thousands found **freedom in Canada**."
+    },
+    {
+     "statement": "Inuit means “the people” in Inuktitut.",
+     "answer": true,
+     "explain": "Inuit means **“the people”**."
+    },
+    {
+     "statement": "Canada's national anthem is “God Save the King”.",
+     "answer": false,
+     "explain": "The national anthem is **“O Canada”**. “God Save the King” is the royal anthem."
+    }
+   ],
+   "hook": "True or false x3 🇨🇦 The Underground Railroad, Inuit and the anthem.",
+   "yt": "True or false x3: Underground Railroad, Inuit, the anthem | Canadian citizenship test quiz",
+   "date": "2026-12-31",
+   "time": "16:03",
+   "exam": "cz",
+   "id": "1231-cz-tf-railroad-inuit-anthem",
+   "music": "a1-sunday",
+   "caption": "True or false x3 🇨🇦 The Underground Railroad, Inuit and the anthem.\n\nHow many did you get right? Comment 0, 1, 2 or 3 👇\n\nWant 20 more? Free 20-question practice test, no sign-up: examwise.ca (link in bio).\n\nIndependent practice. Not affiliated with IRCC.\n\n#canadiancitizenship #citizenshiptest #canadiancitizenshiptest #newcomerstocanada"
+  },
+  {
+   "slug": "level-9-clb",
+   "label": "CELPIP-GENERAL SCORES",
+   "question": "You get CELPIP-General level 9 in listening. What CLB level is that?",
+   "options": [
+    "CLB 7",
+    "CLB 8",
+    "CLB 9",
+    "CLB 10"
+   ],
+   "answer": 2,
+   "explain": "CELPIP-General levels 3 to 12 match **CLB levels one to one**. Level 9 = **CLB 9**.",
+   "extra": "Levels 3 to 12 match CLB one to one.",
+   "yt": "Level 9 to CLB | CELPIP-General practice quiz",
+   "date": "2026-12-19",
+   "time": "17:03",
+   "exam": "cp",
+   "kind": "abcd",
+   "id": "1219-cp-level-9-clb",
+   "music": "a3-steady",
+   "comment": "Comment A, B, C or D 👇",
+   "caption": "You get CELPIP-General level 9 in listening. What CLB level is that? Comment A, B, C or D 👇\n\nLevels 3 to 12 match CLB one to one.\n\nMock 1 free with an account: link in bio → examwise.ca/celpip\n\nIndependent. Not affiliated with Paragon Testing Enterprises.\n\n#celpipgeneral #celpipgeneralpractice #canadapr #expressentry #canadaimmigration"
+  },
+  {
+   "slug": "reading-questions",
+   "label": "CELPIP-GENERAL READING",
+   "question": "How many questions are in CELPIP-General Reading?",
+   "options": [
+    "24",
+    "32",
+    "38",
+    "45"
+   ],
+   "answer": 2,
+   "explain": "**38 questions** in **4 parts**, in about 43 to 56 minutes.",
+   "extra": "38 questions, 4 parts, about 43 to 56 minutes.",
+   "yt": "How many Reading questions? | CELPIP-General practice quiz",
+   "date": "2026-12-20",
+   "time": "17:03",
+   "exam": "cp",
+   "kind": "abcd",
+   "id": "1220-cp-reading-questions",
+   "music": "a4-focus",
+   "comment": "Comment A, B, C or D 👇",
+   "caption": "How many questions are in CELPIP-General Reading? Comment A, B, C or D 👇\n\n38 questions, 4 parts, about 43 to 56 minutes.\n\nMock 1 free with an account: link in bio → examwise.ca/celpip\n\nIndependent. Not affiliated with Paragon Testing Enterprises.\n\n#celpipgeneral #celpipgeneralpractice #canadapr #expressentry #canadaimmigration"
+  },
+  {
+   "slug": "lowest-clb",
+   "label": "CELPIP-GENERAL SCORES",
+   "question": "Listening 8, Reading 7, Writing 6, Speaking 9. What is your lowest CLB?",
+   "options": [
+    "CLB 6",
+    "CLB 7",
+    "CLB 7.5",
+    "CLB 8"
+   ],
+   "answer": 0,
+   "explain": "Each skill gets its own level. Many IRCC programs set a **minimum for every skill**, so your **lowest one** counts.",
+   "extra": "Each skill is scored on its own, and many IRCC programs set a minimum for every skill.",
+   "yt": "What is your lowest CLB? | CELPIP-General practice quiz",
+   "date": "2026-12-21",
+   "time": "17:03",
+   "exam": "cp",
+   "kind": "abcd",
+   "id": "1221-cp-lowest-clb",
+   "music": "a1-sunday",
+   "comment": "Comment A, B, C or D 👇",
+   "caption": "Listening 8, Reading 7, Writing 6, Speaking 9. What is your lowest CLB? Comment A, B, C or D 👇\n\nEach skill is scored on its own, and many IRCC programs set a minimum for every skill.\n\nMock 1 free with an account: link in bio → examwise.ca/celpip\n\nIndependent. Not affiliated with Paragon Testing Enterprises.\n\n#celpipgeneral #celpipgeneralpractice #canadapr #expressentry #canadaimmigration"
+  },
+  {
+   "slug": "speaking-tasks",
+   "label": "CELPIP-GENERAL SPEAKING",
+   "question": "How many speaking tasks are in CELPIP-General?",
+   "options": [
+    "4",
+    "6",
+    "8",
+    "10"
+   ],
+   "answer": 2,
+   "explain": "**8 tasks** in about **15 minutes**, from Giving Advice to Describing an Unusual Situation.",
+   "extra": "8 tasks in about 15 minutes.",
+   "yt": "How many Speaking tasks? | CELPIP-General practice quiz",
+   "date": "2026-12-22",
+   "time": "17:03",
+   "exam": "cp",
+   "kind": "abcd",
+   "id": "1222-cp-speaking-tasks",
+   "music": "a2-morning",
+   "comment": "Comment A, B, C or D 👇",
+   "caption": "How many speaking tasks are in CELPIP-General? Comment A, B, C or D 👇\n\n8 tasks in about 15 minutes.\n\nMock 1 free with an account: link in bio → examwise.ca/celpip\n\nIndependent. Not affiliated with Paragon Testing Enterprises.\n\n#celpipgeneral #celpipgeneralpractice #canadapr #expressentry #canadaimmigration"
+  },
+  {
+   "slug": "results-days",
+   "label": "CELPIP-GENERAL RESULTS",
+   "question": "CELPIP-General scores are online how soon after your test?",
+   "options": [
+    "Same day",
+    "2–4 business days",
+    "2 weeks",
+    "1 month"
+   ],
+   "answer": 1,
+   "explain": "Scores are online in **2–4 business days**. Weekends and **holidays don't count**.",
+   "extra": "2-4 business days, and weekends and holidays don't count. Testing this week? Plan for that.",
+   "yt": "How fast are results? | CELPIP-General practice quiz",
+   "date": "2026-12-23",
+   "time": "17:03",
+   "exam": "cp",
+   "kind": "abcd",
+   "id": "1223-cp-results-days",
+   "music": "a3-steady",
+   "comment": "Comment A, B, C or D 👇",
+   "caption": "CELPIP-General scores are online how soon after your test? Comment A, B, C or D 👇\n\n2-4 business days, and weekends and holidays don't count. Testing this week? Plan for that.\n\nMock 1 free with an account: link in bio → examwise.ca/celpip\n\nIndependent. Not affiliated with Paragon Testing Enterprises.\n\n#celpipgeneral #celpipgeneralpractice #canadapr #expressentry #canadaimmigration"
+  },
+  {
+   "slug": "citizenship-level-4",
+   "label": "CELPIP-GENERAL SCORES",
+   "question": "For citizenship, IRCC asks for CLB 4 in speaking and listening. Which CELPIP-General level is that?",
+   "options": [
+    "Level 2",
+    "Level 3",
+    "Level 4",
+    "Level 7"
+   ],
+   "answer": 2,
+   "explain": "CELPIP-General **level 4 = CLB 4**. For citizenship, that's in **speaking and listening**.",
+   "extra": "For citizenship, IRCC asks for CLB 4 in speaking and listening.",
+   "yt": "Citizenship and CLB 4 | CELPIP-General practice quiz",
+   "date": "2026-12-24",
+   "time": "17:03",
+   "exam": "cp",
+   "kind": "abcd",
+   "id": "1224-cp-citizenship-level-4",
+   "music": "a4-focus",
+   "comment": "Comment A, B, C or D 👇",
+   "caption": "For citizenship, IRCC asks for CLB 4 in speaking and listening. Which CELPIP-General level is that? Comment A, B, C or D 👇\n\nFor citizenship, IRCC asks for CLB 4 in speaking and listening.\n\nMock 1 free with an account: link in bio → examwise.ca/celpip\n\nIndependent. Not affiliated with Paragon Testing Enterprises.\n\n#celpipgeneral #celpipgeneralpractice #canadapr #expressentry #canadaimmigration"
+  },
+  {
+   "slug": "writing-time",
+   "label": "CELPIP-GENERAL WRITING",
+   "question": "CELPIP-General Writing has 2 tasks. How much time do you get in total?",
+   "options": [
+    "30 min",
+    "45 min",
+    "53 min",
+    "60 min"
+   ],
+   "answer": 2,
+   "explain": "**53 minutes** for both tasks: an email and survey questions.",
+   "extra": "53 minutes for an email and a survey response.",
+   "yt": "How long is Writing? | CELPIP-General practice quiz",
+   "date": "2026-12-25",
+   "time": "17:03",
+   "exam": "cp",
+   "kind": "abcd",
+   "id": "1225-cp-writing-time",
+   "music": "a1-sunday",
+   "comment": "Comment A, B, C or D 👇",
+   "caption": "CELPIP-General Writing has 2 tasks. How much time do you get in total? Comment A, B, C or D 👇\n\n53 minutes for an email and a survey response.\n\nMock 1 free with an account: link in bio → examwise.ca/celpip\n\nIndependent. Not affiliated with Paragon Testing Enterprises.\n\n#celpipgeneral #celpipgeneralpractice #canadapr #expressentry #canadaimmigration"
+  },
+  {
+   "slug": "fsw-clb-7",
+   "label": "CELPIP-GENERAL SCORES",
+   "question": "Express Entry, Federal Skilled Worker: what's the minimum language level?",
+   "options": [
+    "CLB 4",
+    "CLB 5",
+    "CLB 7",
+    "CLB 9"
+   ],
+   "answer": 2,
+   "explain": "Federal Skilled Worker asks for at least **CLB 7 in all 4 skills**. In CELPIP-General, that's **level 7** in each.",
+   "extra": "Federal Skilled Worker asks for at least CLB 7 in all 4 skills.",
+   "yt": "Federal Skilled Worker minimum CLB | CELPIP-General practice quiz",
+   "date": "2026-12-26",
+   "time": "17:03",
+   "exam": "cp",
+   "kind": "abcd",
+   "id": "1226-cp-fsw-clb-7",
+   "music": "a2-morning",
+   "comment": "Comment A, B, C or D 👇",
+   "caption": "Express Entry, Federal Skilled Worker: what's the minimum language level? Comment A, B, C or D 👇\n\nFederal Skilled Worker asks for at least CLB 7 in all 4 skills.\n\nMock 1 free with an account: link in bio → examwise.ca/celpip\n\nIndependent. Not affiliated with Paragon Testing Enterprises.\n\n#celpipgeneral #celpipgeneralpractice #canadapr #expressentry #canadaimmigration"
+  },
+  {
+   "slug": "listening-parts",
+   "label": "CELPIP-GENERAL LISTENING",
+   "question": "How many parts are in CELPIP-General Listening?",
+   "options": [
+    "3",
+    "4",
+    "6",
+    "8"
+   ],
+   "answer": 2,
+   "explain": "**6 parts**, **38 questions**, in about 46 to 55 minutes.",
+   "extra": "6 parts, 38 questions, about 46 to 55 minutes.",
+   "yt": "How many Listening parts? | CELPIP-General practice quiz",
+   "date": "2026-12-27",
+   "time": "17:03",
+   "exam": "cp",
+   "kind": "abcd",
+   "id": "1227-cp-listening-parts",
+   "music": "a3-steady",
+   "comment": "Comment A, B, C or D 👇",
+   "caption": "How many parts are in CELPIP-General Listening? Comment A, B, C or D 👇\n\n6 parts, 38 questions, about 46 to 55 minutes.\n\nMock 1 free with an account: link in bio → examwise.ca/celpip\n\nIndependent. Not affiliated with Paragon Testing Enterprises.\n\n#celpipgeneral #celpipgeneralpractice #canadapr #expressentry #canadaimmigration"
+  },
+  {
+   "slug": "score-validity",
+   "label": "CELPIP-GENERAL SCORES",
+   "question": "How long are CELPIP-General scores valid?",
+   "options": [
+    "6 months",
+    "1 year",
+    "2 years",
+    "5 years"
+   ],
+   "answer": 2,
+   "explain": "Scores are valid for **two years** from the date your **score report** is issued.",
+   "extra": "Valid for two years from the date the score report is issued.",
+   "yt": "How long are scores valid? | CELPIP-General practice quiz",
+   "date": "2026-12-28",
+   "time": "17:03",
+   "exam": "cp",
+   "kind": "abcd",
+   "id": "1228-cp-score-validity",
+   "music": "a4-focus",
+   "comment": "Comment A, B, C or D 👇",
+   "caption": "How long are CELPIP-General scores valid? Comment A, B, C or D 👇\n\nValid for two years from the date the score report is issued.\n\nMock 1 free with an account: link in bio → examwise.ca/celpip\n\nIndependent. Not affiliated with Paragon Testing Enterprises.\n\n#celpipgeneral #celpipgeneralpractice #canadapr #expressentry #canadaimmigration"
+  },
+  {
+   "slug": "speaking-task-3",
+   "label": "CELPIP-GENERAL SPEAKING",
+   "question": "What is CELPIP-General Speaking Task 3?",
+   "options": [
+    "Giving Advice",
+    "Describing a Scene",
+    "Expressing Opinions",
+    "Making Predictions"
+   ],
+   "answer": 1,
+   "explain": "Task 1 is Giving Advice. Task 3 is **Describing a Scene**. Task 4 is Making Predictions.",
+   "extra": "Task 1 Giving Advice, Task 3 Describing a Scene, Task 4 Making Predictions.",
+   "yt": "What is Speaking Task 3? | CELPIP-General practice quiz",
+   "date": "2026-12-29",
+   "time": "17:03",
+   "exam": "cp",
+   "kind": "abcd",
+   "id": "1229-cp-speaking-task-3",
+   "music": "a1-sunday",
+   "comment": "Comment A, B, C or D 👇",
+   "caption": "What is CELPIP-General Speaking Task 3? Comment A, B, C or D 👇\n\nTask 1 Giving Advice, Task 3 Describing a Scene, Task 4 Making Predictions.\n\nMock 1 free with an account: link in bio → examwise.ca/celpip\n\nIndependent. Not affiliated with Paragon Testing Enterprises.\n\n#celpipgeneral #celpipgeneralpractice #canadapr #expressentry #canadaimmigration"
+  },
+  {
+   "slug": "writing-task-2",
+   "label": "CELPIP-GENERAL WRITING",
+   "question": "What is CELPIP-General Writing Task 2?",
+   "options": [
+    "Writing an essay",
+    "Responding to Survey Questions",
+    "Summarizing an article",
+    "Writing a letter"
+   ],
+   "answer": 1,
+   "explain": "Task 1 is Writing an Email. Task 2 is **Responding to Survey Questions**.",
+   "extra": "Task 1 is Writing an Email. Task 2 is Responding to Survey Questions.",
+   "yt": "What is Writing Task 2? | CELPIP-General practice quiz",
+   "date": "2026-12-30",
+   "time": "17:03",
+   "exam": "cp",
+   "kind": "abcd",
+   "id": "1230-cp-writing-task-2",
+   "music": "a2-morning",
+   "comment": "Comment A, B, C or D 👇",
+   "caption": "What is CELPIP-General Writing Task 2? Comment A, B, C or D 👇\n\nTask 1 is Writing an Email. Task 2 is Responding to Survey Questions.\n\nMock 1 free with an account: link in bio → examwise.ca/celpip\n\nIndependent. Not affiliated with Paragon Testing Enterprises.\n\n#celpipgeneral #celpipgeneralpractice #canadapr #expressentry #canadaimmigration"
+  },
+  {
+   "slug": "test-length",
+   "label": "CELPIP-GENERAL TEST DAY",
+   "question": "How long is the full CELPIP-General test?",
+   "options": [
+    "About 1 hour",
+    "About 2 hours",
+    "About 3 hours",
+    "Two separate days"
+   ],
+   "answer": 2,
+   "explain": "All 4 skills in **one sitting of about 3 hours**, all on a computer.",
+   "extra": "All 4 skills, one sitting, about 3 hours, all on a computer.",
+   "yt": "How long is the test? | CELPIP-General practice quiz",
+   "date": "2026-12-31",
+   "time": "17:03",
+   "exam": "cp",
+   "kind": "abcd",
+   "id": "1231-cp-test-length",
+   "music": "a3-steady",
+   "comment": "Comment A, B, C or D 👇",
+   "caption": "How long is the full CELPIP-General test? Comment A, B, C or D 👇\n\nAll 4 skills, one sitting, about 3 hours, all on a computer.\n\nMock 1 free with an account: link in bio → examwise.ca/celpip\n\nIndependent. Not affiliated with Paragon Testing Enterprises.\n\n#celpipgeneral #celpipgeneralpractice #canadapr #expressentry #canadaimmigration"
+  }
+ ],
+ "carousels": [
+  {
+   "date": "2026-12-20",
+   "exam": "cz",
+   "slug": "k1-who-runs-canada",
+   "slides": [
+    {
+     "t": "cover",
+     "kicker": "GOVERNMENT BASICS",
+     "title": "Who runs [Canada?]",
+     "sub": "5 roles to know for the test. Quick check on slide 4."
+    },
+    {
+     "t": "rows",
+     "kicker": "WHO'S WHO",
+     "rows": [
+      [
+       "The King",
+       "Canada's head of state"
+      ],
+      [
+       "Governor General",
+       "Represents the King in Canada"
+      ],
+      [
+       "Prime Minister",
+       "Head of government"
+      ],
+      [
+       "House of Commons",
+       "Elected Members of Parliament"
+      ],
+      [
+       "Senate",
+       "Appointed senators who review bills"
+      ]
+     ]
+    },
+    {
+     "t": "steps",
+     "kicker": "HOW A BILL BECOMES LAW",
+     "rows": [
+      [
+       "1",
+       "Debated and voted on in the House of Commons"
+      ],
+      [
+       "2",
+       "Reviewed and voted on in the Senate"
+      ],
+      [
+       "3",
+       "Royal Assent from the Governor General"
+      ]
+     ],
+     "note": "After Royal Assent, the bill becomes law."
+    },
+    {
+     "t": "quiz",
+     "kicker": "QUICK CHECK",
+     "question": "Who is Canada's head of government?",
+     "options": [
+      "The King",
+      "The Governor General",
+      "The Prime Minister",
+      "The Chief Justice"
+     ]
+    },
+    {
+     "t": "answer",
+     "answer": 2,
+     "options": [
+      "The King",
+      "The Governor General",
+      "The Prime Minister",
+      "The Chief Justice"
+     ],
+     "note": "The King is head of state. Free 20-question practice test: link in bio."
+    }
+   ],
+   "caption": "Who runs Canada? Swipe through, then test yourself on slide 4 👉",
+   "id": "1220-cz-k1-who-runs-canada",
+   "time": "11:03",
+   "caption_full": "Who runs Canada? Swipe through, then test yourself on slide 4 👉\n\nFree 20-question practice test, no sign-up: link in bio.\n\nIndependent practice. Not affiliated with IRCC.\n\n#canadiancitizenship #citizenshiptest #canadiancitizenshiptest #newcomerstocanada"
+  },
+  {
+   "date": "2026-12-22",
+   "exam": "cp",
+   "slug": "k2-celpip-general-in-numbers",
+   "slides": [
+    {
+     "t": "cover",
+     "kicker": "TEST OVERVIEW",
+     "title": "CELPIP-General [in numbers]",
+     "sub": "4 skills, about 3 hours, one sitting."
+    },
+    {
+     "t": "rows",
+     "kicker": "THE 4 SKILLS",
+     "rows": [
+      [
+       "Listening",
+       "6 parts · 38 questions · 46–55 min"
+      ],
+      [
+       "Reading",
+       "4 parts · 38 questions · 43–56 min"
+      ],
+      [
+       "Writing",
+       "2 tasks · 53 min"
+      ],
+      [
+       "Speaking",
+       "8 tasks · about 15 min"
+      ]
+     ]
+    },
+    {
+     "t": "rows",
+     "kicker": "AFTER THE TEST",
+     "rows": [
+      [
+       "Results",
+       "Online in 2–4 business days"
+      ],
+      [
+       "Levels",
+       "Match CLB levels one to one"
+      ],
+      [
+       "Valid",
+       "Two years from your score report date"
+      ]
+     ],
+     "note": "Weekends and holidays don't count as business days."
+    },
+    {
+     "t": "cta",
+     "kicker": "MOCK 1 FREE",
+     "title": "Practise the full test",
+     "sub": "Full CELPIP-General mock tests with test-day timers. Mock 1 is free with an account.",
+     "button": "Link in bio → examwise.ca/celpip"
+    }
+   ],
+   "caption": "CELPIP-General in numbers: 4 skills, about 3 hours, one sitting. Save this for test prep 📌",
+   "id": "1222-cp-k2-celpip-general-in-numbers",
+   "time": "11:03",
+   "caption_full": "CELPIP-General in numbers: 4 skills, about 3 hours, one sitting. Save this for test prep 📌\n\nMock 1 free with an account: link in bio → examwise.ca/celpip\n\nIndependent. Not affiliated with Paragon Testing Enterprises.\n\n#celpipgeneral #celpipgeneralpractice #canadapr #expressentry #canadaimmigration"
+  },
+  {
+   "date": "2026-12-24",
+   "exam": "cz",
+   "slug": "k3-when-provinces-joined",
+   "slides": [
+    {
+     "t": "cover",
+     "kicker": "CANADIAN HISTORY",
+     "title": "When did they [join Canada?]",
+     "sub": "From 4 provinces to 10 provinces and 3 territories. Quick check on slide 4."
+    },
+    {
+     "t": "timeline",
+     "kicker": "1867 TO 1873",
+     "rows": [
+      [
+       "1867",
+       "Ontario, Quebec, Nova Scotia, New Brunswick"
+      ],
+      [
+       "1870",
+       "Manitoba and the Northwest Territories"
+      ],
+      [
+       "1871",
+       "British Columbia"
+      ],
+      [
+       "1873",
+       "Prince Edward Island"
+      ]
+     ]
+    },
+    {
+     "t": "timeline",
+     "kicker": "1898 TO 1999",
+     "rows": [
+      [
+       "1898",
+       "Yukon"
+      ],
+      [
+       "1905",
+       "Alberta and Saskatchewan"
+      ],
+      [
+       "1949",
+       "Newfoundland and Labrador"
+      ],
+      [
+       "1999",
+       "Nunavut"
+      ]
+     ]
+    },
+    {
+     "t": "quiz",
+     "kicker": "QUICK CHECK",
+     "question": "Which province was the last to join Canada?",
+     "options": [
+      "Alberta",
+      "British Columbia",
+      "Newfoundland and Labrador",
+      "Prince Edward Island"
+     ]
+    },
+    {
+     "t": "answer",
+     "answer": 2,
+     "options": [
+      "Alberta",
+      "British Columbia",
+      "Newfoundland and Labrador",
+      "Prince Edward Island"
+     ],
+     "note": "Newfoundland and Labrador joined in 1949. Free 20-question practice test: link in bio."
+    }
+   ],
+   "caption": "When did each province and territory join Canada? Swipe through, then test yourself on slide 4 👉",
+   "id": "1224-cz-k3-when-provinces-joined",
+   "time": "11:03",
+   "caption_full": "When did each province and territory join Canada? Swipe through, then test yourself on slide 4 👉\n\nFree 20-question practice test, no sign-up: link in bio.\n\nIndependent practice. Not affiliated with IRCC.\n\n#canadiancitizenship #citizenshiptest #canadiancitizenshiptest #newcomerstocanada"
+  },
+  {
+   "date": "2026-12-26",
+   "exam": "cp",
+   "slug": "k4-levels-and-clb",
+   "slides": [
+    {
+     "t": "cover",
+     "kicker": "SCORES",
+     "title": "Your level [is your CLB]",
+     "sub": "What CELPIP-General levels mean for PR and citizenship."
+    },
+    {
+     "t": "rows",
+     "kicker": "CELPIP-GENERAL LEVEL → CLB",
+     "rows": [
+      [
+       "Level 9",
+       "CLB 9"
+      ],
+      [
+       "Level 7",
+       "CLB 7"
+      ],
+      [
+       "Level 4",
+       "CLB 4"
+      ]
+     ],
+     "note": "Levels 3 to 12 match CLB levels one to one, skill by skill."
+    },
+    {
+     "t": "rows",
+     "kicker": "WHAT IRCC ASKS FOR",
+     "rows": [
+      [
+       "Citizenship",
+       "CLB 4 in speaking and listening"
+      ],
+      [
+       "Federal Skilled Worker",
+       "CLB 7 in all 4 skills"
+      ],
+      [
+       "Express Entry",
+       "Higher CLB adds CRS points"
+      ]
+     ],
+     "note": "Check your own program's rules on canada.ca."
+    },
+    {
+     "t": "cta",
+     "kicker": "MOCK 1 FREE",
+     "title": "Find your weakest skill",
+     "sub": "Full CELPIP-General mock tests with test-day timers. Mock 1 is free with an account.",
+     "button": "Link in bio → examwise.ca/celpip"
+    }
+   ],
+   "caption": "Your CELPIP-General level is your CLB level, skill by skill. Here's what IRCC asks for 👉",
+   "id": "1226-cp-k4-levels-and-clb",
+   "time": "11:03",
+   "caption_full": "Your CELPIP-General level is your CLB level, skill by skill. Here's what IRCC asks for 👉\n\nMock 1 free with an account: link in bio → examwise.ca/celpip\n\nIndependent. Not affiliated with Paragon Testing Enterprises.\n\n#celpipgeneral #celpipgeneralpractice #canadapr #expressentry #canadaimmigration"
+  },
+  {
+   "date": "2026-12-28",
+   "exam": "cz",
+   "slug": "k5-canadian-symbols",
+   "slides": [
+    {
+     "t": "cover",
+     "kicker": "CANADIAN SYMBOLS",
+     "title": "6 symbols [on the test]",
+     "sub": "Know these before test day. Quick check on slide 4."
+    },
+    {
+     "t": "rows",
+     "kicker": "SYMBOLS 1–3",
+     "rows": [
+      [
+       "Maple leaf flag",
+       "First raised in 1965"
+      ],
+      [
+       "“O Canada”",
+       "National anthem since 1980"
+      ],
+      [
+       "Motto",
+       "A Mari Usque ad Mare: from sea to sea"
+      ]
+     ]
+    },
+    {
+     "t": "rows",
+     "kicker": "SYMBOLS 4–6",
+     "rows": [
+      [
+       "The Crown",
+       "A symbol of the state in Canada"
+      ],
+      [
+       "Hockey",
+       "National winter sport"
+      ],
+      [
+       "Lacrosse",
+       "National summer sport"
+      ]
+     ]
+    },
+    {
+     "t": "quiz",
+     "kicker": "QUICK CHECK",
+     "question": "What is Canada's national summer sport?",
+     "options": [
+      "Hockey",
+      "Lacrosse",
+      "Baseball",
+      "Soccer"
+     ]
+    },
+    {
+     "t": "answer",
+     "answer": 1,
+     "options": [
+      "Hockey",
+      "Lacrosse",
+      "Baseball",
+      "Soccer"
+     ],
+     "note": "Hockey is the national winter sport. Free 20-question practice test: link in bio."
+    }
+   ],
+   "caption": "6 Canadian symbols to know for the citizenship test. Swipe through, then test yourself on slide 4 👉",
+   "id": "1228-cz-k5-canadian-symbols",
+   "time": "11:03",
+   "caption_full": "6 Canadian symbols to know for the citizenship test. Swipe through, then test yourself on slide 4 👉\n\nFree 20-question practice test, no sign-up: link in bio.\n\nIndependent practice. Not affiliated with IRCC.\n\n#canadiancitizenship #citizenshiptest #canadiancitizenshiptest #newcomerstocanada"
+  },
+  {
+   "date": "2026-12-30",
+   "exam": "cp",
+   "slug": "k6-listening-6-parts",
+   "slides": [
+    {
+     "t": "cover",
+     "kicker": "LISTENING",
+     "title": "The 6 parts, [in order]",
+     "sub": "38 questions, about 46–55 minutes."
+    },
+    {
+     "t": "rows",
+     "kicker": "PARTS 1–3",
+     "rows": [
+      [
+       "Part 1",
+       "Listening to Problem Solving · 8 questions"
+      ],
+      [
+       "Part 2",
+       "Listening to a Daily Life Conversation · 5 questions"
+      ],
+      [
+       "Part 3",
+       "Listening for Information · 6 questions"
+      ]
+     ]
+    },
+    {
+     "t": "rows",
+     "kicker": "PARTS 4–6",
+     "rows": [
+      [
+       "Part 4",
+       "Listening to a News Item · 5 questions"
+      ],
+      [
+       "Part 5",
+       "Listening to a Discussion · 8 questions"
+      ],
+      [
+       "Part 6",
+       "Listening to Viewpoints · 6 questions"
+      ]
+     ]
+    },
+    {
+     "t": "cta",
+     "kicker": "MOCK 1 FREE",
+     "title": "Practise all 6 parts",
+     "sub": "Full CELPIP-General mock tests with test-day timers. Mock 1 is free with an account.",
+     "button": "Link in bio → examwise.ca/celpip"
+    }
+   ],
+   "caption": "CELPIP-General Listening: the 6 parts, in order. Save this for your next practice 📌",
+   "id": "1230-cp-k6-listening-6-parts",
+   "time": "11:03",
+   "caption_full": "CELPIP-General Listening: the 6 parts, in order. Save this for your next practice 📌\n\nMock 1 free with an account: link in bio → examwise.ca/celpip\n\nIndependent. Not affiliated with Paragon Testing Enterprises.\n\n#celpipgeneral #celpipgeneralpractice #canadapr #expressentry #canadaimmigration"
+  }
+ ]
+}

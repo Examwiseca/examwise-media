@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html><head><meta charset="utf-8">
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+html,body{width:1080px;height:1350px;overflow:hidden}
+body{font-family:Inter,"Noto Color Emoji",sans-serif}
+.s{position:absolute;inset:0;background:#faf5ec;color:#101f3f}
+.s.dark{background:#101f3f;color:#fff}
+.brand{position:absolute;left:72px;top:62px;font-family:"Inter Display",Inter,sans-serif;font-weight:800;font-size:64px;letter-spacing:-1.5px;color:#c8102e}
+.cp .brand{color:#0f6b5c}
+.dark .brand{color:#fdd23e;font-size:88px}
+.cnt{position:absolute;right:72px;top:86px;font-size:30px;font-weight:600;color:#55607a}
+.dark .cnt{color:#c9d0dd}
+.body{position:absolute;left:72px;right:72px;top:240px}
+.kick{font-weight:800;font-size:40px;letter-spacing:3px;color:#c8102e;margin-bottom:34px}
+.dark .kick{color:#fdd23e}
+.cov .body{top:330px}
+.ttl{font-family:"Inter Display",Inter,sans-serif;font-weight:800;font-size:124px;line-height:1.0;letter-spacing:-3.5px}
+.ttl em{font-style:normal;color:#fdd23e}
+.sub{font-size:46px;line-height:1.35;color:#dfe4ee;margin-top:40px}
+.row{display:flex;align-items:flex-start;padding:26px 0;border-bottom:2px solid #e8e0d2}
+.row:last-child{border-bottom:none}
+.row .dot{width:30px;height:30px;border-radius:15px;background:#c8102e;flex:none;margin:12px 28px 0 0}
+.row .a{font-weight:700;font-size:50px;line-height:1.15}
+.row .b{font-size:38px;line-height:1.3;color:#55607a;margin-top:6px}
+.row .yr{font-family:"Inter Display",Inter,sans-serif;font-weight:800;font-size:64px;color:#c8102e;width:230px;flex:none;line-height:1}
+.row .yt{font-weight:600;font-size:46px;line-height:1.25;padding-top:6px}
+.step{width:80px;height:80px;border-radius:40px;background:#101f3f;color:#fff;font-weight:800;font-size:40px;display:flex;align-items:center;justify-content:center;flex:none;margin-right:34px}
+.note{font-size:36px;line-height:1.4;color:#55607a;margin-top:34px}
+.q{font-family:"Inter Display",Inter,sans-serif;font-weight:800;font-size:70px;line-height:1.08;letter-spacing:-1.5px;margin-bottom:40px}
+.opt{height:118px;border-radius:24px;background:#fff;border:3px solid #e6dfd2;margin-bottom:22px;display:flex;align-items:center;padding:0 32px;font-weight:600;font-size:44px}
+.opt .l{width:62px;height:62px;border-radius:31px;border:3px solid #101f3f;font-weight:700;font-size:30px;display:flex;align-items:center;justify-content:center;margin-right:26px;flex:none}
+.opt.dim{opacity:.38}
+.opt.ok{background:#dcf2e6;border-color:#1f8a57}
+.opt.ok .l{background:#1f8a57;border-color:#1f8a57;color:#fff}
+.hint{font-size:32px;color:#55607a;margin-top:6px}
+.ans{font-family:"Inter Display",Inter,sans-serif;font-weight:800;font-size:76px;letter-spacing:-1.5px;margin-bottom:34px}
+.btn{display:inline-block;margin-top:48px;background:#fdd23e;color:#101f3f;font-weight:800;font-size:46px;padding:26px 42px;border-radius:60px}
+.foot{position:absolute;left:72px;bottom:62px}
+.foot b{display:block;font-weight:800;font-size:46px}
+.foot small{display:block;font-size:22px;color:#6b7590;margin-top:8px}
+.dark .foot small{color:#aab3c5}
+.swipe{position:absolute;right:72px;bottom:74px;font-weight:700;font-size:34px}
+.dark .swipe{color:#fdd23e}
+</style></head><body><div id="root"></div>
+<script>
+const L="ABCD";
+function nb(s){return s.replace(/CELPIP-General/g,'<span style="white-space:nowrap">CELPIP-General</span>');}
+function show(k,i){
+  const s=k.slides[i], N=k.slides.length, cz=k.exam==='cz';
+  const dark=['cover','cta'].includes(s.t);
+  const brand=cz?'Citizenship test':'CELPIP-General';
+  const disc=cz?'Independent practice · Not affiliated with IRCC':'Independent. Not affiliated with Paragon Testing Enterprises.';
+  let body='';
+  if(s.t==='cover') body=`<div class="kick">${s.kicker}</div><div class="ttl">${nb(s.title.replace(/\[(.+?)\]/,'<em>$1</em>'))}</div><div class="sub">${nb(s.sub)}</div>`;
+  if(s.t==='cta') body=`<div class="kick">${s.kicker}</div><div class="ttl" style="font-size:104px">${s.title}</div><div class="sub">${nb(s.sub)}</div><div class="btn">${s.button}</div>`;
+  if(s.t==='rows') body=`<div class="kick">${nb(s.kicker)}</div>`+s.rows.map(r=>`<div class="row"><div class="dot"></div><div><div class="a">${r[0]}</div><div class="b">${nb(r[1])}</div></div></div>`).join('')+(s.note?`<div class="note">${s.note}</div>`:'');
+  if(s.t==='steps') body=`<div class="kick">${s.kicker}</div>`+s.rows.map(r=>`<div class="row" style="align-items:center"><div class="step">${r[0]}</div><div class="a" style="font-weight:600;font-size:46px">${r[1]}</div></div>`).join('')+(s.note?`<div class="note">${s.note}</div>`:'');
+  if(s.t==='timeline') body=`<div class="kick">${s.kicker}</div>`+s.rows.map(r=>`<div class="row"><div class="yr">${r[0]}</div><div class="yt">${r[1]}</div></div>`).join('');
+  if(s.t==='quiz') body=`<div class="kick">${s.kicker}</div><div class="q">${s.question}</div>`+s.options.map((o,j)=>`<div class="opt"><div class="l">${L[j]}</div>${o}</div>`).join('')+`<div class="hint">Answer on the next slide →</div>`;
+  if(s.t==='answer') body=`<div class="kick">ANSWER</div><div class="ans" style="${s.options[s.answer].length>20?'font-size:60px':''}">${L[s.answer]}: ${s.options[s.answer]}</div>`+s.options.map((o,j)=>`<div class="opt ${j===s.answer?'ok':'dim'}"><div class="l">${L[j]}</div>${o}</div>`).join('')+`<div class="note" style="font-size:32px">${s.note}</div>`;
+  document.getElementById('root').innerHTML=`<div class="s ${dark?'dark':''} ${cz?'cz':'cp'} ${s.t==='cover'?'cov':''}">
+    <div class="brand">${brand}</div><div class="cnt">${i+1} / ${N}</div><div class="body">${body}</div>
+    <div class="foot"><b>examwise.ca</b><small>${disc}</small></div>${i<N-1?'<div class="swipe">Swipe →</div>':''}</div>`;
+  const b=document.querySelector('.body'); return b.getBoundingClientRect().bottom;
+}
+</script></body></html>

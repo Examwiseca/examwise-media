@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html><head><meta charset="utf-8">
+<style>
+@font-face{font-family:IDisp;src:local("Inter Display Bold"),local("InterDisplay-Bold");font-weight:800}
+*{box-sizing:border-box;margin:0;padding:0}
+html,body{width:1080px;height:1920px;background:#101f3f;overflow:hidden}
+body{font-family:Inter,"Noto Color Emoji",sans-serif;color:#fff;position:relative}
+#q{position:absolute;left:0;top:0;width:1080px;height:1920px}
+.hdr{position:absolute;left:70px;right:70px;top:185px;height:100px;display:flex;align-items:center;gap:26px}
+.kick{font-weight:800;font-size:44px;letter-spacing:4px;color:#fdd23e;white-space:nowrap}
+.site{font-weight:800;font-size:46px;color:#fff;white-space:nowrap}
+.badge{position:absolute;right:0;width:104px;height:104px;border-radius:52px;background:#fdd23e;color:#101f3f;font-weight:800;font-size:62px;display:flex;align-items:center;justify-content:center}
+.ques{position:absolute;left:70px;right:70px;top:330px;font-family:"Inter Display",Inter,sans-serif;font-weight:800;font-size:92px;line-height:1.0;letter-spacing:-2.5px}
+.opts{position:absolute;left:70px;right:70px}
+.opt{height:140px;border-radius:28px;background:#fff;margin-bottom:22px;display:flex;align-items:center;padding:0 36px;color:#101f3f;font-weight:600;font-size:46px;border:4px solid #fff;position:relative}
+.opt .l{width:74px;height:74px;border-radius:37px;background:#101f3f;color:#fff;font-weight:700;font-size:34px;display:flex;align-items:center;justify-content:center;margin-right:28px;flex:none}
+.opt .t{white-space:nowrap}
+.opt.ok{background:#dcf2e6;border-color:#1f8a57}
+.opt.ok .l{background:#1f8a57}
+.below{position:absolute;left:70px;right:70px}
+.bar{height:16px;border-radius:8px;background:#3c4860;overflow:hidden}
+.bar i{display:block;height:100%;background:#fdd23e;border-radius:8px}
+.cmt{margin-top:30px;font-weight:700;font-size:40px;color:#fdd23e}
+.foot{position:absolute;left:70px;top:1590px}
+.foot b{display:block;font-weight:800;font-size:46px}
+.foot small{display:block;font-size:24px;color:#aab3c5;margin-top:8px}
+.rev{position:absolute;left:70px;right:70px}
+.chk{font-family:"Inter Display",Inter,sans-serif;font-weight:800;font-size:68px;color:#5fd69a;letter-spacing:-1.5px;display:flex;align-items:center;white-space:nowrap}
+.chk svg{width:56px;height:56px;margin-right:18px}
+.exp{margin-top:36px;background:#fff;border-radius:28px;padding:36px 38px;color:#101f3f;font-size:40px;line-height:1.38}
+.exp em{font-style:normal;font-weight:700;color:#d0142c}
+#end{position:absolute;left:0;top:0;width:1080px;height:1920px;background:#101f3f;opacity:0}
+#end .in{position:absolute;left:70px;right:70px;top:620px}
+#end .s1{font-weight:800;font-size:54px;color:#fdd23e}
+#end .s2{font-family:"Inter Display",Inter,sans-serif;font-weight:800;font-size:100px;line-height:1.02;letter-spacing:-2.5px;margin-top:26px}
+#end .s3{font-size:44px;line-height:1.4;color:#dfe4ee;margin-top:34px}
+#end .btn{display:inline-block;margin-top:46px;background:#fdd23e;color:#101f3f;font-weight:800;font-size:46px;padding:26px 42px;border-radius:60px}
+#end small{position:absolute;left:70px;top:1500px;font-size:24px;color:#aab3c5}
+</style></head>
+<body>
+<div id="q"></div>
+<div id="end"><div class="in"><div class="s1">examwise.ca</div><div class="s2" id="e2"></div><div class="s3" id="e3"></div><div class="btn" id="e4"></div></div><small id="e5"></small></div>
+<script>
+const CHECK='<svg viewBox="0 0 24 24"><path d="M3 12.5l6 6L21 6" fill="none" stroke="#5fd69a" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/></svg>';
+const L="ABCD";
+let R=null, scenes=[], DUR=0, cur=-1;
+function nb(s){return s.replace(/CELPIP-General/g,'<span style="white-space:nowrap">CELPIP-General</span>');}
+function md(s){return nb(s.replace(/\*\*(.+?)\*\*/g,'<em>$1</em>'));}
+function fitText(el,start,maxH,min){let f=start;el.style.fontSize=f+'px';while(el.scrollHeight>maxH&&f>min){f-=3;el.style.fontSize=f+'px';}return f;}
+function fitLine(el,maxW,start){let f=start;el.style.fontSize=f+'px';while(el.scrollWidth>maxW&&f>28){f-=2;el.style.fontSize=f+'px';}}
+// Scene = one question screen. abcd: 1 scene; tf3: 3 scenes.
+function setup(r){
+  R=r; scenes=[];
+  if(r.kind==='abcd'){
+    scenes.push({kick:r.label,q:r.question,opts:r.options,ans:r.answer,exp:r.explain,cmt:r.comment||'Comment A, B, C or D 👇',t0:0,cd:5,len:9.6});
+    DUR=12.6;
+  } else {
+    r.items.forEach((it,i)=>scenes.push({kick:`TRUE OR FALSE · ${i+1} OF 3`,q:it.statement,opts:['True','False'],ans:it.answer?0:1,exp:it.explain,cmt:'Comment A or B 👇',t0:i*7.5,cd:4,len:7.5}));
+    DUR=26.6;
+  }
+  const cz=r.exam==='cz';
+  document.getElementById('e2').textContent=cz?'Want 20 more?':'Practise the whole test';
+  document.getElementById('e3').textContent=cz?'Free 20-question practice test. Every answer explained. No sign-up.':'Full CELPIP-General mock tests with test-day timers. Mock 1 is free.';
+  document.getElementById('e4').textContent=cz?'Link in bio · examwise.ca':'examwise.ca/celpip';
+  document.getElementById('e5').textContent=cz?'Independent practice · Not affiliated with IRCC':'Independent. Not affiliated with Paragon Testing Enterprises.';
+  cur=-1;
+  return DUR;
+}
+function build(i){
+  const s=scenes[i], q=document.getElementById('q');
+  const disc=R.exam==='cz'?'Independent practice · Not affiliated with IRCC':'Independent. Not affiliated with Paragon Testing Enterprises.';
+  q.innerHTML=`<div class="hdr"><div class="kick">${s.kick}</div><div class="badge" id="bd">5</div><div class="site" id="st">examwise.ca</div></div>
+  <div class="ques" id="qu">${nb(s.q)}</div><div class="opts" id="op"></div>
+  <div class="below" id="bl"><div class="bar"><i id="bi"></i></div><div class="cmt">${s.cmt}</div></div>
+  <div class="rev" id="rv"><div class="chk">${CHECK}<span>${s.opts.length===4?L[s.ans]+': ':''}${s.opts[s.ans]}</span></div><div class="exp" id="ex">${md(s.exp)}</div></div>
+  <div class="foot" id="ft"><b>examwise.ca</b><small>${disc}</small></div>`;
+  const qu=document.getElementById('qu');
+  fitText(qu,92,s.opts.length===4?380:440,56);
+  const top=330+qu.offsetHeight+48;
+  const op=document.getElementById('op'); op.style.top=top+'px';
+  s.opts.forEach((o,k)=>{const d=document.createElement('div');d.className='opt';d.id='o'+k;d.innerHTML=`<div class="l">${L[k]}</div><div class="t">${o}</div>`;op.appendChild(d);fitLine(d.querySelector('.t'),940-8-72-74-28,46);});
+  const below=top+s.opts.length*162+24;
+  document.getElementById('bl').style.top=below+'px';
+  document.getElementById('rv').style.top=(below-10)+'px';
+  const ck=document.querySelector('.chk span'); fitLine(ck,940-80,68);
+  const kk=document.querySelector('.kick'); fitLine(kk,940-26-300,44);
+  const ex=document.getElementById('ex'); fitText(ex,40,1840-below-130,30);
+  const ft=document.getElementById('ft'); ft.style.top=Math.max(below+150,1560)+'px';
+  cur=i;
+}
+function clamp(x){return Math.max(0,Math.min(1,x));}
+function setT(t){
+  const endStart=DUR-(R.kind==='abcd'?3.0:4.1);
+  let i=scenes.length-1; for(let k=0;k<scenes.length;k++){if(t<scenes[k].t0+scenes[k].len){i=k;break;}}
+  if(i!==cur) build(i);
+  const s=scenes[i], lt=t-s.t0;
+  const rev=lt>=s.cd;
+  const left=Math.max(0,s.cd-lt);
+  document.getElementById('bd').textContent=Math.max(1,Math.ceil(left-1e-6));
+  document.getElementById('bd').style.display=rev?'none':'flex';
+  document.getElementById('st').style.display=rev?'block':'none';
+  document.getElementById('bi').style.width=(100*left/s.cd)+'%';
+  document.getElementById('bl').style.display=rev?'none':'block';
+  document.getElementById('ft').style.display=rev?'none':'block';
+  const rv=document.getElementById('rv'); rv.style.display=rev?'block':'none';
+  if(rev){ rv.querySelector('.chk').style.opacity=clamp((lt-s.cd)/0.25); document.getElementById('ex').style.opacity=clamp((lt-s.cd-0.6)/0.35); }
+  s.opts.forEach((o,k)=>{document.getElementById('o'+k).classList.toggle('ok',rev&&k===s.ans);});
+  // quick fade-in of each new scene except the very first (frame 1 must be full brightness)
+  document.getElementById('q').style.opacity = (i>0 && lt<0.15)? (0.4+0.6*lt/0.15) : 1;
+  document.getElementById('end').style.opacity=clamp((t-endStart)/0.3);
+}
+</script></body></html>
