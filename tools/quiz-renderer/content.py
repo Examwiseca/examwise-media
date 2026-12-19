@@ -132,7 +132,7 @@ cp = {
   question="For citizenship, IRCC asks for CLB 4 in speaking and listening. Which CELPIP-General level is that?",
   options=["Level 2", "Level 3", "Level 4", "Level 7"], answer=2,
   explain="CELPIP-General **level 4 = CLB 4**. For citizenship, that's in **speaking and listening**.",
-  extra="For citizenship, IRCC asks for CLB 4 in speaking and listening.",
+  extra="CELPIP-General levels match CLB levels one to one, skill by skill.",
   yt="Citizenship and CLB 4 | CELPIP-General practice quiz"),
 "2026-12-25": dict(slug="writing-time", label="CELPIP-GENERAL WRITING",
   question="CELPIP-General Writing has 2 tasks. How much time do you get in total?",
